@@ -20,6 +20,6 @@ pytest = "^9.0.0"
 addopts = "-q"
 pythonpath = [".", "src"]
 filterwarnings = [
-  "ignore:Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater\\.:UserWarning:langchain_core._api.deprecation",
+  "ignore:Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater\\.:UserWarning:langchain_core.utils.pydantic",
   "ignore:'asyncio.iscoroutinefunction' is deprecated.*:DeprecationWarning:langchain_core.runnables.utils",
 ]
