@@ -1735,8 +1735,4 @@ cffi = ["cffi (>=1.17,<2.0) ; platform_python_implementation != \"PyPy\" and pyt
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-<<<<<<< HEAD
-content-hash = "3cf8706e26256e7eb32684e93412c6af7c7d918f762a94eeaaed9170ebcd4b4b"
-=======
-content-hash = "c85b7794466fafc604fb4c902790adfba0914d55763210c38b4e5c9bae188a3c"
->>>>>>> b63a666 (Update dependency pytest to v9 [SECURITY])
+content-hash = "624c14e57a28c7371f7baec7a69c8d6f1413b96c6994dddad5b2935a70ef8ac4"
