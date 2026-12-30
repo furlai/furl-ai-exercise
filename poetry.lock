@@ -546,20 +546,24 @@ uuid-utils = ">=0.12.0"
 
 [[package]]
 name = "langchain-openai"
-version = "1.1.14"
+version = "1.8.11"
 description = "An integration package connecting OpenAI and LangChain"
 optional = false
-python-versions = "<4.0.0,>=3.10.0"
+python-versions = "<4.0.0,>=3.11.0"
 groups = ["main"]
 files = [
-    {file = "langchain_openai-1.1.14-py3-none-any.whl", hash = "sha256:cb525d2011f9813fc15a7dcfd4bca5b87badcbcb2c113a7fbe45d1b8a1bbb69c"},
-    {file = "langchain_openai-1.1.14.tar.gz", hash = "sha256:71b4262932fabe506ce79c175dbc956cc48f24d81e20b27662df493147750643"},
+    {file = "langchain_openai-1.8.11-py3-none-any.whl", hash = "sha256:0c526ad2803b02a080cbb8fa26512bafa9fe663bfe7130a1154d1cecfd40c1f5"},
+    {file = "langchain_openai-1.8.11.tar.gz", hash = "sha256:5d7c6f546685d3c6226d0fee2ed1ee979b9c3562ede93f24d691aa69392e2a9d"},
 ]
 
 [package.dependencies]
-langchain-core = ">=1.2.31,<2.0.0"
-openai = ">=2.26.0,<3.0.0"
-tiktoken = ">=0.7.0,<1.0.0"
+certifi = ">=2024.6.2"
+langchain-core = ">=1.9.4,<2.0.0"
+openai = ">=2.45.0"
+tiktoken = ">=0.7.0"
+
+[package.extras]
+azure-identity = ["aiohttp (>=3.11.0)", "azure-identity (>=1.25.0)"]
 
 [[package]]
 name = "langchain-protocol"
@@ -2002,4 +2006,4 @@ cffi = ["cffi (>=1.17,<2.0) ; platform_python_implementation != \"PyPy\" and pyt
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "2e5976ad566e6e64cd910614e86378a32e8dc2ae10b069b5418245705161a159"
+content-hash = "c5748cddf72e94b0a4f085906f74ed1123e38e5c0f54e05202d8049c02ceb6ff"
